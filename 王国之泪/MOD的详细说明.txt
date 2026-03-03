@@ -1,0 +1,71 @@
+补丁说明：
+
+20fps_stable_static：将游戏的帧速率目标设置为 20 fps，并将游戏时间缩放为以 20fps 运行。
+请勿与30fps_stable_static混合
+请勿与 60fps_stable_static 混合
+
+30fps_stable_static：将游戏的帧率目标设置为 30 fps，并将游戏时间缩放为以 30fps 运行。
+请勿与 20fps_stable_static 混合
+请勿与 60fps_stable_static 混合
+
+60fps_stable_static：将游戏的帧速率目标设置为 60 fps，并将游戏时间缩放为以 60fps 运行。
+请勿与 20fps_stable_static 混合
+请勿与30fps_stable_static混合
+
+CutsceneFix_stable：当您在过场动画中时，将帧速率降低到 30fps。
+不要与 Dynamic FPS 混合
+
+DynamicFPSv1.5.1：Chuck 的动态 FPS 模组。缩放游戏以正确的速度运行，无论您的帧速率如何。
+不要与 Cutscene Fix 混合
+不要与 DynamicFPS++ 混合
+不要与 DynamicFPS++30 混合使用
+如果您将 60 fps pchtxt 文件与静态 60 fps 一起使用，请确保重新启用 60 fps pchtxt 文件中的相关行
+
+DynamicFPS++：我的 DynamicFPS 版本。包括静态 60 fps 和过场动画修复。
+不要与 Cutscene Fix 混合
+不要与 DynamicFPS 混合
+不要与 DynamicFPS++30 混合使用
+请勿与 20fps_stable_static、30fps_stable_static 或 60fps_stable_static 混合
+
+DynamicFPS++30：我的 DynamicFPS 版本。包括静态 30 fps 和过场动画修复。
+不要与 Cutscene Fix 混合
+不要与 DynamicFPS 混合
+不要与 DynamicFPS++ 混合
+请勿与 20fps_stable_static、30fps_stable_static 或 60fps_stable_static 混合
+
+VisualFixes_1008P_Chuck：将游戏的内部分辨率设置为 1792x1008。这使用旧的 pchtxt 方法，并且似乎比新方法更稳定。
+请勿与 VisualFixes_1008P_FXAA_On/Off_FSR_Off 混合
+
+VisualFixes_1008P_FXAA_Off_FSR_Off：将游戏的内部分辨率设置为 1792x1008。这也会禁用 Dynamic Resolution 和 FSR，因此您不应将其与其他执行相同作的 Mod 一起使用。
+请勿与 VisualFixes_1008p_Chuck 混合
+请勿与 VisualFixes_DisableFSR 混合
+请勿与 VisualFixes_DisableFXAA 混合
+请勿与VisualFixes_DisableDynamicResolution混合
+请注意，这当前会导致游戏版本 1.0.0 崩溃。如果您使用的是 1.0.0，请更新您的游戏或禁用此 mod
+如果您选择禁用该模组，您可以选择使用 Chuck 的版本
+
+VisualFixes_1008P_FXAA_On_FSR_Off：与 VisualFixes_1008P_FXAA_Off_FSR_Off 相同，但启用了 FXAA。
+请勿与 VisualFixes_1008p_Chuck 混合
+请勿与 VisualFixes_DisableFSR 混合
+请勿与 VisualFixes_DisableFXAA 混合
+请勿与VisualFixes_DisableDynamicResolution混合
+请注意，这当前会导致游戏版本 1.0.0 崩溃。如果您使用的是 1.0.0，请更新您的游戏或禁用此 mod
+如果您选择禁用该模组，您可以选择使用 Chuck 的版本
+
+VisualFixes_AnisotropicFix：通过更改某些纹理的过滤类型，使各向异性过滤在仿真器上正常工作。什么是各向异性过滤？
+
+VisualFixes_DisableDynamicResolution：关闭内置的动态分辨率功能。Dynamic Resolution 动态调整游戏分辨率（降低视觉质量）以提高帧速率。
+请勿与 VisualFixes_1008P_FXAA_On/Off_FSR_Off 混合
+
+VisualFixes_DisableFSR：禁用内置的 FSR 升频器。FSR 是一种放大技术，用于以较低的分辨率提高图像质量。
+请勿与 VisualFixes_1008P_FXAA_On/Off_FSR_Off 混合
+
+VisualFixes_DisableFXAA：确保 FXAA 已禁用。什么是 FXAA？
+请勿与 VisualFixes_1008P_FXAA_On/Off_FSR_Off 混合。请注意，这当前会导致游戏版本 1.0.0 崩溃。如果您使用的是 1.0.0，请更新您的游戏或禁用此 mod
+请注意，此 mod 是一个文件夹，其中包含每个游戏版本此 mod 的不同版本。选择与您正在使用的版本对应的版本。
+
+VisualFixes_DisableQualityReduction：禁用内置的 LOD 减少以响应低性能。这应该会以牺牲性能为代价来提高图像质量。
+
+VisualFixes_DisableTargetingDOF：在定位时禁用景深效果。什么是景深？
+
+VisualFixes_ShadowResolution：将阴影贴图分辨率设置为 1024x1024，文件中列出其他选项。什么是阴影贴图？
